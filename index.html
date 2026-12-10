@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GymOS Elite Fitness — Train Smarter. Grow Stronger.</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/public.css">
+</head>
+<body>
+  <header class="pub-nav">
+    <div class="pub-container pub-nav-inner">
+      <a href="index.html" class="brand-link">
+        <img src="assets/logo.svg" alt="GymOS Logo" class="brand-logo" id="pub-logo">
+        <span class="brand-text" id="pub-brand">Gym<span>OS</span></span>
+      </a>
+      <nav class="pub-links">
+        <a href="#about">About Us</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#plans">Plans</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div style="display:flex;gap:8px;align-items:center;">
+        <a href="#trial" class="btn btn-secondary btn-sm">Free Trial</a>
+        <a href="login.html" class="btn btn-primary btn-sm">Member / Staff Login</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="pub-hero" id="home">
+    <div class="pub-container pub-hero-grid">
+      <div>
+        <span class="badge badge-primary" style="margin-bottom:14px;background:rgba(59,130,246,0.22);color:#93c5fd;">Centralized Fitness & Coaching</span>
+        <h1 id="hero-title">Build Real Strength at GymOS Elite Fitness</h1>
+        <p id="hero-sub">Olympic lifting platforms, precision cardio zones, certified coaches, and personalized workout & nutrition plans — all powered by GymOS.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a href="#trial" class="btn btn-primary btn-lg">Book a Free Trial</a>
+          <a href="#plans" class="btn btn-secondary btn-lg">Join Now — View Plans</a>
+          <a href="dashboard.html" class="btn btn-ghost btn-lg" style="color:#e2e8f0;border:1px solid rgba(255,255,255,0.25);">Open Admin ERP →</a>
+        </div>
+      </div>
+      <div class="card" style="background:rgba(15,23,42,0.8);border-color:#334155;color:#fff;">
+        <div class="card-body">
+          <h3 style="color:#fff;margin-bottom:6px;">Book a Free Trial Session</h3>
+          <p style="font-size:12.5px;color:#94a3b8;margin-bottom:14px;">Submit your details to schedule a complimentary floor & coach consultation.</p>
+          <form id="hero-trial-form">
+            <div class="form-group" style="margin-bottom:10px;"><input type="text" class="form-control" name="name" placeholder="Your Full Name *" required></div>
+            <div class="form-group" style="margin-bottom:10px;"><input type="tel" class="form-control" name="mobile" placeholder="10-Digit Mobile Number *" required></div>
+            <div class="form-group" style="margin-bottom:10px;"><input type="email" class="form-control" name="email" placeholder="Email Address"></div>
+            <div class="form-group" style="margin-bottom:10px;">
+              <select class="form-select" name="fitnessGoal">
+                <option value="Weight Loss">Goal: Weight Loss</option>
+                <option value="Muscle Gain">Goal: Muscle Gain</option>
+                <option value="Strength Training">Goal: Strength Training</option>
+                <option value="General Fitness">Goal: General Fitness</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Book Free Trial</button>
+          </form>
+          <div style="font-size:11px;color:#94a3b8;margin-top:8px;">Note: Local demo CRM saves enquiries in this browser; shared cross-device enquiries require a backend API.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pub-section pub-section-alt" id="about">
+    <div class="pub-container">
+      <div class="pub-section-head">
+        <h2>About Our Club</h2>
+        <p id="pub-about-text">Equipped for beginners, athletes, and everyday lifters with structured batch coaching, digital progress tracking, and clean modern spaces.</p>
+      </div>
+      <div class="grid-4">
+        <div class="kpi-card"><div><div class="kpi-label">Floor Space</div><div class="kpi-value">8,500 sq ft</div><div class="kpi-meta">Dedicated zones</div></div><div class="kpi-icon blue"><i data-lucide="maximize"></i></div></div>
+        <div class="kpi-card"><div><div class="kpi-label">Open Hours</div><div class="kpi-value" id="pub-hours">05:30 – 22:00</div><div class="kpi-meta">Mon to Sun</div></div><div class="kpi-icon green"><i data-lucide="clock"></i></div></div>
+        <div class="kpi-card"><div><div class="kpi-label">Certified Coaches</div><div class="kpi-value" id="pub-trainer-count">4+</div><div class="kpi-meta">Strength & Nutrition</div></div><div class="kpi-icon blue"><i data-lucide="award"></i></div></div>
+        <div class="kpi-card"><div><div class="kpi-label">Active Community</div><div class="kpi-value" id="pub-member-count">100%</div><div class="kpi-meta">Goal-oriented</div></div><div class="kpi-icon orange"><i data-lucide="heart-pulse"></i></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pub-section" id="facilities">
+    <div class="pub-container">
+      <div class="pub-section-head">
+        <h2>World-Class Facilities</h2>
+        <p>Everything you need under one roof for strength, conditioning, mobility, and recovery.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card"><div class="card-body"><h3>Olympic Lifting & Free Weights</h3><p style="color:var(--text-secondary);margin-top:6px;">Competition power racks, calibrated plates, and dumbbells up to 50 kg.</p></div></div>
+        <div class="card"><div class="card-body"><h3>Cardio & Conditioning Turf</h3><p style="color:var(--text-secondary);margin-top:6px;">Commercial treadmills, Concept2 rowers, spin bikes, sled tracks & battle ropes.</p></div></div>
+        <div class="card"><div class="card-body"><h3>Personal Training & Diet Lab</h3><p style="color:var(--text-secondary);margin-top:6px;">1-on-1 coaching, body composition screening, and custom meal & workout plans.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pub-section pub-section-alt" id="plans">
+    <div class="pub-container">
+      <div class="pub-section-head">
+        <h2>Membership Plans</h2>
+        <p>Transparent pricing synchronized directly with our front desk catalog.</p>
+      </div>
+      <div class="grid-3" id="pub-plans-grid"></div>
+    </div>
+  </section>
+
+  <section class="pub-section" id="trainers">
+    <div class="pub-container">
+      <div class="pub-section-head">
+        <h2>Meet Our Trainers</h2>
+        <p>Certified specialists dedicated to your form, consistency, and long-term progress.</p>
+      </div>
+      <div class="grid-4" id="pub-trainers-grid"></div>
+    </div>
+  </section>
+
+  <section class="pub-section pub-section-alt" id="gallery">
+    <div class="pub-container">
+      <div class="pub-section-head">
+        <h2>Gym Zones & Gallery</h2>
+        <p>Explore our training bays and coaching studios.</p>
+      </div>
+      <div class="grid-3">
+        <div class="gallery-tile"><h3>Strength & Power Bay</h3><p style="margin:0;opacity:0.85;font-size:13px;">3 Olympic Power Racks • Deadlifting Platforms</p></div>
+        <div class="gallery-tile" style="background:linear-gradient(135deg,#0f172a,#0369a1);"><h3>Cardio & Spin Studio</h3><p style="margin:0;opacity:0.85;font-size:13px;">Commercial Treadmills • Spin Bikes • HIIT Zone</p></div>
+        <div class="gallery-tile" style="background:linear-gradient(135deg,#0f172a,#15803d);"><h3>Functional Turf & Mobility</h3><p style="margin:0;opacity:0.85;font-size:13px;">Kettlebells • Sleds • Stretching Studio</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pub-section" id="testimonials">
+    <div class="pub-container">
+      <div class="pub-section-head">
+        <h2>Member Stories</h2>
+        <p>Real feedback from members training with our coaches.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card"><div class="card-body"><p>"Structured hypertrophy programming and QR check-ins make staying consistent effortless."</p><strong>— Aarav S., Annual Member</strong></div></div>
+        <div class="card"><div class="card-body"><p>"Lost 4.2 kg in 8 weeks with Coach Ananya's balanced vegetarian meal guide and morning batch."</p><strong>— Priya M., Quarterly Member</strong></div></div>
+        <div class="card"><div class="card-body"><p>"Clean equipment, zero wait time on squat racks, and transparent billing with instant receipts."</p><strong>— Kabir V., Student Member</strong></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pub-section pub-section-alt" id="trial">
+    <div class="pub-container">
+      <div class="grid-2" id="contact">
+        <div>
+          <h2 style="margin-bottom:10px;">Contact Us & Visit</h2>
+          <p style="color:var(--text-secondary);" id="pub-contact-details"></p>
+          <div class="alert alert-info" style="margin-top:16px;">
+            <div><strong>Local Demo CRM Notice:</strong> Enquiries and "Join Now" requests submitted here are saved immediately into the <strong>Enquiries & Leads</strong> module inside this same browser. Shared enquiries across separate devices require connecting a backend server.</div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header"><div class="card-title">Join Now / General Enquiry</div></div>
+          <div class="card-body">
+            <form id="contact-enquiry-form">
+              <div class="form-grid">
+                <div class="form-group"><label class="form-label">Full Name *</label><input type="text" class="form-control" name="name" required></div>
+                <div class="form-group"><label class="form-label">Mobile Number *</label><input type="tel" class="form-control" name="mobile" required></div>
+                <div class="form-group"><label class="form-label">Email</label><input type="email" class="form-control" name="email"></div>
+                <div class="form-group"><label class="form-label">Interested Plan</label><select class="form-select" name="interestedPlanId" id="pub-plan-select"></select></div>
+                <div class="form-group full"><label class="form-label">Message / Preferred Timing</label><textarea class="form-control" name="notes" rows="2"></textarea></div>
+              </div>
+              <button type="submit" class="btn btn-primary" style="margin-top:12px;">Submit Enquiry</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="pub-footer">
+    <div class="pub-container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center;">
+      <div><strong style="color:#fff;" id="pub-footer-name">GymOS Elite Fitness</strong> • Built with HTML5, CSS3, Vanilla JS, LocalStorage & IndexedDB</div>
+      <div style="display:flex;gap:16px;">
+        <a href="login.html" style="color:#cbd5e1;">Staff & Member Login</a>
+        <a href="dashboard.html" style="color:#cbd5e1;">Admin Dashboard</a>
+        <a href="member-portal.html" style="color:#cbd5e1;">Member Portal</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/seed.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/pages/public.js"></script>
+</body>
+</html>
